@@ -31,4 +31,5 @@ This project analyses consumer complaint records from the New York City Departme
 - **Outcomes & Speed:** Most cases closed as `Closed - Info Not Provided` (`30,686`, median 31 days) or `Referred` (`27,135`, median 2 days), while `Resolved / Completed` cases (`13,382`) had a median resolution time of 6 days.
 - **Channels & Boroughs:** Most complaints came through `311` (`57,133`), followed by `Online` (`18,847`). Manhattan had the highest complaint count (`21,245`), while Queens recorded the highest total monetary relief (`$590,501`).
 - **Refunds:** Total monetary relief across the dataset reached **$2,524,384**, led by Home Improvement Contractors (`$1,138,690` across 161 cases) and Secondhand Dealer - Auto (`$310,084` across 72 cases).
+  
 
