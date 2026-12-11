@@ -15,7 +15,6 @@ This project analyses consumer complaint records from the New York City Departme
 ## Tools & Libraries Used
 - **Python 3** & **Jupyter Notebook**
 - **Pandas** & **NumPy** for data cleaning and grouping
-- **OpenPyXL** for reading the Excel dataset
 - **Matplotlib** & **Seaborn** for static charts
 - **Plotly Express** for interactive charts
 
